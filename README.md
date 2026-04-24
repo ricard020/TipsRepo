@@ -26,7 +26,7 @@ TipsRepo es una base de conocimientos y vitrina de documentación que asiste a m
 
 ## Captura de Pantalla
 
-![Captura de pantalla](assets/images/logo.png)
+![Captura de pantalla](assets/images/screenshot.png)
 
 ## Tecnologías Utilizadas
 
