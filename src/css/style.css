@@ -1,0 +1,194 @@
+:root {
+    /* Light Mode Defaults */
+    --primary: #0284c7;
+    /* Sky 600 */
+    --primary-dark: #0f172a;
+    /* Slate 900 - used for buttons */
+    --surface: #ffffff;
+    --background: #f8fafc;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+
+    /* Accents - Light */
+    --accent-emerald-bg: #d1fae5;
+    /* emerald-100 */
+    --accent-emerald-text: #059669;
+    /* emerald-600 */
+
+    --accent-blue-bg: #dbeafe;
+    /* blue-100 */
+    --accent-blue-text: #2563eb;
+    /* blue-600 */
+
+    --accent-purple-bg: #f3e8ff;
+    /* purple-100 */
+    --accent-purple-text: #9333ea;
+    /* purple-600 */
+
+    --accent-amber-bg: #fef3c7;
+    /* amber-100 */
+    --accent-amber-text: #d97706;
+    /* amber-600 */
+
+    --accent-orange-bg: #ffedd5;
+    /* orange-100 */
+    --accent-orange-text: #ea580c;
+    /* orange-600 */
+
+    /* Hover/Active states */
+    --bg-hover: #f1f5f9;
+    /* Slate 100 */
+    --bg-active: #e2e8f0;
+    /* Slate 200 */
+    --bg-badge: #bae6fd;
+    /* Sky 200 - Stronger visibility */
+
+    --text-on-primary: #ffffff;
+
+    /* Scrollbar */
+    --scrollbar-track: #f8fafc;
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-thumb-hover: #94a3b8;
+}
+
+.dark {
+    /* Dark Mode Overrides */
+    --primary: #38bdf8;
+    /* Sky 400 */
+    --primary-dark: #162441;
+    /* Deep Blue */
+    --surface: #1E293B;
+    /* Slate 800 */
+    --background: #0f172a;
+    /* Slate 900 */
+    --text-main: #f8fafc;
+    /* Slate 50 */
+    --text-muted: #94a3b8;
+    /* Slate 400 */
+    --border: rgba(51, 65, 85, 0.5);
+    /* Slate 700ish */
+
+    /* Accents - Dark */
+    --accent-emerald-bg: rgba(16, 185, 129, 0.1);
+    /* emerald-500/10 */
+    --accent-emerald-text: #34d399;
+    /* emerald-400 */
+
+    --accent-blue-bg: rgba(59, 130, 246, 0.1);
+    /* blue-500/10 */
+    --accent-blue-text: #60a5fa;
+    /* blue-400 */
+
+    --accent-purple-bg: rgba(168, 85, 247, 0.1);
+    /* purple-500/10 */
+    --accent-purple-text: #c084fc;
+    /* purple-400 */
+
+    --accent-amber-bg: rgba(245, 158, 11, 0.1);
+    /* amber-500/10 */
+    --accent-amber-text: #fbbf24;
+    /* amber-400 */
+
+    --accent-orange-bg: rgba(249, 115, 22, 0.1);
+    /* orange-500/10 */
+    --accent-orange-text: #fb923c;
+    /* orange-400 */
+
+    /* Hover/Active states */
+    --bg-hover: rgba(51, 65, 85, 0.3);
+    /* Slate 700/30 */
+    --bg-active: rgba(51, 65, 85, 0.5);
+    /* Slate 700/50 */
+    --bg-badge: #334155;
+    /* Slate 700 for visibility on Slate 800 surface */
+
+    --text-on-primary: #020617;
+    /* Slate 950 - Darker text on primary */
+
+    /* Scrollbar */
+    --scrollbar-track: #0f172a;
+    --scrollbar-thumb: #334155;
+    --scrollbar-thumb-hover: #475569;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.icon-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom Smooth Animations */
+@keyframes slide-in-right {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.animate-slide-in-right {
+    animation: slide-in-right 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 0.3s ease-out forwards;
+}
+
+/* Subtle Fade Animation for Icons */
+@keyframes icon-fade {
+    0% {
+        opacity: 0.5;
+        transform: scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.animate-icon-fade {
+    animation: icon-fade 0.3s ease-out forwards;
+}
+
+/* Sidebar Accordion transition handled via transition-all duration-300 in main.js classes */
+/* but ensuring the ease curve is premium */
+.transition-all {
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
